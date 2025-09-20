@@ -1,0 +1,37 @@
+body,
+html {
+  height: 100%;
+  margin: 0;
+  background: #12171b;
+  overflow: hidden;
+}
+
+* {
+  position: relative;
+  box-sizing: border-box;
+}
+
+.wrapper {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+h1 {
+  font-family: 'Saira Extra Condensed', sans-serif;
+  color: #86c7df;
+  font-size: clamp(32px, 12vw, 160px);
+  margin: 0;
+  padding: 0;
+  user-select: none;
+  text-transform: uppercase;
+  line-height: 1.1;
+  /* Fixed invalid unit */
+}
+
+h1 span {
+  display: inline-block;
+  /* For individual character animation */
+}
